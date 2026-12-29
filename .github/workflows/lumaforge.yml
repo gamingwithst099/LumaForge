@@ -1,0 +1,19 @@
+name: LumaForge macOS
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: xcrun -f metal || xcodebuild -downloadComponent MetalToolchain
+      - run: script/build-lumaforge
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LumaForge-macOS
+          path: target/*/release/LumaForge-*.dmg
+          if-no-files-found: error

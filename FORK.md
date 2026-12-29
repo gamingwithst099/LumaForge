@@ -1,0 +1,3 @@
+LumaForge is an independent modified version of Zed from https://github.com/zed-industries/zed at a83ce67129. Changes dated 2026-12-29 cover app identity, settings, task templates, documentation and packaging. No affiliation with Zed Industries or OpenAI is implied.
+
+The editor crate declares GPL-3.0-or-later. LumaForge editor changes use GPL-3.0-or-later. Keep LICENSE-GPL, LICENSE-APACHE, individual package licenses, copyright and third-party notices. Codex is a separate optional executable. Before distributing binaries, provide the exact corresponding source and build scripts alongside the download and review dependency notices and remaining upstream branding.

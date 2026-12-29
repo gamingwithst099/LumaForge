@@ -1,0 +1,7 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")/.."
+for tool in cargo rustc; do command -v "$tool" || { echo "Missing $tool. Install rustup and the pinned toolchain."; exit 1; }; done
+xcrun -f metal
+unset MACOS_CERTIFICATE MACOS_SIGNING_KEY
+exec script/bundle-mac
