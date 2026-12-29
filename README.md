@@ -1,5 +1,9 @@
 # LumaForge
 
+[Maintainer @gamingwithst099](https://github.com/gamingwithst099) · [Download for Apple Silicon](https://github.com/gamingwithst099/LumaForge/releases/tag/v0.1.0-alpha.1)
+
+Alpha build for testing. The DMG is ad hoc signed and has no Apple notarization.
+
 An experimental macOS editor fork for reviewing Git changes and working with the Codex CLI. Built from Zed. See [fork and license notes](FORK.md).
 
 ## Start a review
